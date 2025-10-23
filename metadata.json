@@ -1,0 +1,5 @@
+
+{
+  "name": "PDFtk GUI - Client-Side Merger",
+  "description": "A web-based tool to merge multiple PDF files. Select your files, reorder them with drag-and-drop, name the output file, and merge them directly in your browser. Also shows the equivalent pdftk command for reference."
+}
